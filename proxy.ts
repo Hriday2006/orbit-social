@@ -16,6 +16,7 @@ const PROTECTED_PREFIXES = [
 ];
 
 function isProtectedPath(pathname: string) {
+  if (pathname === "/") return true;
   return PROTECTED_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));
 }
 
