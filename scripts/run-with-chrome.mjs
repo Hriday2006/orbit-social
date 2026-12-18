@@ -9,7 +9,7 @@ function resolvePort(args) {
   if (shortIdx !== -1 && args[shortIdx + 1]) return args[shortIdx + 1];
   const longIdx = args.indexOf("--port");
   if (longIdx !== -1 && args[longIdx + 1]) return args[longIdx + 1];
-  return process.env.PORT || "3000";
+  return process.env.PORT || "3001";
 }
 
 function findChromeBinary() {
@@ -83,8 +83,8 @@ const targetUrl2 = `http://localhost:3001`;
 const shouldOpen = !process.env.CI && !process.env.VERCEL && process.env.ORBIT_NO_BROWSER !== "1";
 
 if (shouldOpen) {
-  void waitForServerAndOpen(targetUrl);
   void waitForServerAndOpen(targetUrl2);
+  void waitForServerAndOpen(targetUrl);
 }
 
 for (const signal of ["SIGINT", "SIGTERM"]) {
