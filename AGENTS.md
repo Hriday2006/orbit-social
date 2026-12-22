@@ -15,3 +15,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Deployment & Vercel Sync
+
+- After completing and verifying any code or configuration changes in this workspace, always sync the updated project with Vercel production (`npx vercel --prod --yes`) — and push to the configured Git remote (`git push`) if `origin` is connected — so https://orbit-social-rosy.vercel.app stays up to date.

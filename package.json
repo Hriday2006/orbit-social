@@ -9,7 +9,8 @@
     "start": "node scripts/run-with-chrome.mjs start",
     "start:headless": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "deploy": "vercel --prod --yes"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
